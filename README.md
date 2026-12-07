@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Edouard144/leetsolutions/tree/master/0149-max-points-on-a-line) |
 | [0168-excel-sheet-column-title](https://github.com/Edouard144/leetsolutions/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/Edouard144/leetsolutions/tree/master/0171-excel-sheet-column-number) |
+| [0189-rotate-array](https://github.com/Edouard144/leetsolutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Edouard144/leetsolutions/tree/master/0202-happy-number) |
 | [0224-basic-calculator](https://github.com/Edouard144/leetsolutions/tree/master/0224-basic-calculator) |
 | [0273-integer-to-english-words](https://github.com/Edouard144/leetsolutions/tree/master/0273-integer-to-english-words) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Edouard144/leetsolutions/tree/master/0090-subsets-ii) |
 | [0149-max-points-on-a-line](https://github.com/Edouard144/leetsolutions/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/Edouard144/leetsolutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Edouard144/leetsolutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Edouard144/leetsolutions/tree/master/0198-house-robber) |
 | [0217-contains-duplicate](https://github.com/Edouard144/leetsolutions/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/Edouard144/leetsolutions/tree/master/0496-next-greater-element-i) |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/Edouard144/leetsolutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Edouard144/leetsolutions/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Edouard144/leetsolutions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/Edouard144/leetsolutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Edouard144/leetsolutions/tree/master/0202-happy-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Edouard144/leetsolutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Edouard144/leetsolutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
