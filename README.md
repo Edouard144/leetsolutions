@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Edouard144/leetsolutions/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Edouard144/leetsolutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Edouard144/leetsolutions/tree/master/0040-combination-sum-ii) |
+| [0045-jump-game-ii](https://github.com/Edouard144/leetsolutions/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/Edouard144/leetsolutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Edouard144/leetsolutions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Edouard144/leetsolutions/tree/master/0048-rotate-image) |
@@ -299,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Edouard144/leetsolutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Edouard144/leetsolutions/tree/master/0022-generate-parentheses) |
+| [0045-jump-game-ii](https://github.com/Edouard144/leetsolutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/Edouard144/leetsolutions/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Edouard144/leetsolutions/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Edouard144/leetsolutions/tree/master/0063-unique-paths-ii) |
@@ -382,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Edouard144/leetsolutions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/Edouard144/leetsolutions/tree/master/0045-jump-game-ii) |
 | [0678-valid-parenthesis-string](https://github.com/Edouard144/leetsolutions/tree/master/0678-valid-parenthesis-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Edouard144/leetsolutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Edouard144/leetsolutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
