@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/Edouard144/leetsolutions/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/Edouard144/leetsolutions/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Edouard144/leetsolutions/tree/master/0075-sort-colors) |
+| [0085-maximal-rectangle](https://github.com/Edouard144/leetsolutions/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/Edouard144/leetsolutions/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/Edouard144/leetsolutions/tree/master/0090-subsets-ii) |
 | [0149-max-points-on-a-line](https://github.com/Edouard144/leetsolutions/tree/master/0149-max-points-on-a-line) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/Edouard144/leetsolutions/tree/master/0048-rotate-image) |
 | [0063-unique-paths-ii](https://github.com/Edouard144/leetsolutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Edouard144/leetsolutions/tree/master/0064-minimum-path-sum) |
+| [0085-maximal-rectangle](https://github.com/Edouard144/leetsolutions/tree/master/0085-maximal-rectangle) |
 | [0835-image-overlap](https://github.com/Edouard144/leetsolutions/tree/master/0835-image-overlap) |
 ## Linked List
 |  |
@@ -306,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/Edouard144/leetsolutions/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Edouard144/leetsolutions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/Edouard144/leetsolutions/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/Edouard144/leetsolutions/tree/master/0085-maximal-rectangle) |
 | [0096-unique-binary-search-trees](https://github.com/Edouard144/leetsolutions/tree/master/0096-unique-binary-search-trees) |
 | [0097-interleaving-string](https://github.com/Edouard144/leetsolutions/tree/master/0097-interleaving-string) |
 | [0198-house-robber](https://github.com/Edouard144/leetsolutions/tree/master/0198-house-robber) |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Edouard144/leetsolutions/tree/master/0020-valid-parentheses) |
+| [0085-maximal-rectangle](https://github.com/Edouard144/leetsolutions/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Edouard144/leetsolutions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Edouard144/leetsolutions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Edouard144/leetsolutions/tree/master/0145-binary-tree-postorder-traversal) |
@@ -472,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0085-maximal-rectangle](https://github.com/Edouard144/leetsolutions/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/Edouard144/leetsolutions/tree/master/0496-next-greater-element-i) |
 ## Binary Search Tree
 |  |
