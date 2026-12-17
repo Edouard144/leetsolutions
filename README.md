@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Edouard144/leetsolutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0036-valid-sudoku](https://github.com/Edouard144/leetsolutions/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Edouard144/leetsolutions/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/Edouard144/leetsolutions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Edouard144/leetsolutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Edouard144/leetsolutions/tree/master/0141-linked-list-cycle) |
 | [0149-max-points-on-a-line](https://github.com/Edouard144/leetsolutions/tree/master/0149-max-points-on-a-line) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Edouard144/leetsolutions/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0038-count-and-say](https://github.com/Edouard144/leetsolutions/tree/master/0038-count-and-say) |
 | [0043-multiply-strings](https://github.com/Edouard144/leetsolutions/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/Edouard144/leetsolutions/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/Edouard144/leetsolutions/tree/master/0065-valid-number) |
 | [0067-add-binary](https://github.com/Edouard144/leetsolutions/tree/master/0067-add-binary) |
 | [0093-restore-ip-addresses](https://github.com/Edouard144/leetsolutions/tree/master/0093-restore-ip-addresses) |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/Edouard144/leetsolutions/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/Edouard144/leetsolutions/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/Edouard144/leetsolutions/tree/master/0048-rotate-image) |
+| [0049-group-anagrams](https://github.com/Edouard144/leetsolutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Edouard144/leetsolutions/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Edouard144/leetsolutions/tree/master/0056-merge-intervals) |
 | [0059-spiral-matrix-ii](https://github.com/Edouard144/leetsolutions/tree/master/0059-spiral-matrix-ii) |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Edouard144/leetsolutions/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Edouard144/leetsolutions/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/Edouard144/leetsolutions/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/Edouard144/leetsolutions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Edouard144/leetsolutions/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/Edouard144/leetsolutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Edouard144/leetsolutions/tree/master/0088-merge-sorted-array) |
